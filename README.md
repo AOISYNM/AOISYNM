@@ -13,7 +13,7 @@
 width="100%" />
 
 ## 📌 About Me
-- I am currently Learning and Implementing What I Study.
+- I am currently Learning and Implementing What I Study.My core interest is use of python in Ml and DL
 
 
 ##  GitHub Stats & Trophies
