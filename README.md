@@ -18,9 +18,7 @@ width="100%" />
 
 ##  GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/AOISYNM">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AOISYNM&cache_seconds=7200&layout=compact&theme=nightowl&border_radius=10" alt="AOISYNM's GitHub Stats" />
-  </a>
+  
   <img src="https://streak-stats.demolab.com/?user=AOISYNM&theme=nightowl&hide_border=true&cache_seconds=86400" alt="AOISYNM's GitHub Streak" width="49%" />
 </p>
 
