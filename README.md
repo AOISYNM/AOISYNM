@@ -12,7 +12,7 @@
 <img src="https://i.pinimg.com/originals/ad/fc/cd/adfccd6a72515359c1c283f912b67616.gif" alt="Banner"
 width="100%" />
 
-## 📌 About Me
+##  About Me
 - I am currently Learning and Implementing What I Study.My core interest is use of python in Ml and DL
 
 
@@ -37,7 +37,7 @@ width="100%" />
 
 <sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-## 🔗 Connect with Me
+##  Connect with Me
 <p align="center">
   <a href="https://www.linkedin.com/in/punjanpnd/">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
